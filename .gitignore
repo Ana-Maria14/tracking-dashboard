@@ -1,0 +1,12 @@
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Python / Backend
+backend/venv/
+backend/__pycache__/
+backend/instance/
+*.db
+
+# OS Files
+.DS_Store
